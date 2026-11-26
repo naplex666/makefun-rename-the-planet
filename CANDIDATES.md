@@ -40,7 +40,7 @@ Winner: **A — Venus "Jetlag"** (3 edges, 0 losses).
 - v1 (first write): "Venus is now 'Jetlag' — its day lasts longer than its year, so it's
   permanently confused about what time it is." (111 chars)
 - v2 (genuine revision after running the entry): "Venus is now 'Jetlag' — a single day
-  there lasts longer than its whole year, so it never knows what time it is." (TBD chars)
+  there lasts longer than its whole year, so it never knows what time it is." (111 chars)
 - Reason: "a single day there" is more vivid than "its day", "its whole year" stresses the
   mismatch, and "never knows what time it is" lands the punch harder than "permanently
   confused about what time it is" — same meaning, tighter wording, stronger punchline.

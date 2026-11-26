@@ -5,7 +5,7 @@ import { writeFileSync, mkdirSync } from "node:fs";
 import { join } from "node:path";
 
 const line =
-  "Venus is now 'Jetlag' — its day lasts longer than its year, so it's permanently confused about what time it is.";
+  "Venus is now 'Jetlag' — a single day there lasts longer than its whole year, so it never knows what time it is.";
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 mkdirSync(outDir, { recursive: true });
